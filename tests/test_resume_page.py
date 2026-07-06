@@ -24,7 +24,7 @@ class ResumeMakerPageTests(unittest.TestCase):
         self.assertIn("API key", inputs)
         self.assertGreater(len(app.number_input), 0)
         self.assertEqual(app.number_input[0].label, "Generation timeout (seconds)")
-        self.assertEqual(app.number_input[0].value, 180)
+        self.assertEqual(app.number_input[0].value, 300)
         self.assertEqual(
             inputs["OpenAI-compatible base URL"].value,
             "https://api.z.ai/api/coding/paas/v4",

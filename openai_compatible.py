@@ -20,7 +20,7 @@ class OpenAICompatibleConfig:
     api_key: str
     model: str
     json_mode: bool = False
-    timeout: int = 180
+    timeout: int = 300
 
     def __post_init__(self):
         parsed = urlparse(str(self.base_url).strip())

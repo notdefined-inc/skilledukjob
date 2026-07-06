@@ -293,7 +293,7 @@ timeout = st.number_input(
     max_value=300,
     step=30,
     help="GLM reasoning requests can take several minutes for long resumes.",
-    key=restore_widget("provider_timeout", 180),
+    key=restore_widget("provider_timeout", 300),
     on_change=store_widget,
     args=("provider_timeout",),
 )

@@ -128,7 +128,7 @@ you acknowledge the provider notice and press **Generate tailored resume**.
 Credentials, extracted text and generated files are held in the current
 Streamlit session and are not written to application storage.
 
-Generation waits up to 180 seconds by default. Increase the page's Generation
+Generation waits up to 300 seconds by default. Increase the page's Generation
 timeout control, up to 300 seconds, when a reasoning model needs longer.
 
 The generated resume is available as a single-column DOCX and PDF. Every

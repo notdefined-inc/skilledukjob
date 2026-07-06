@@ -25,11 +25,11 @@ class OpenAICompatibleTests(unittest.TestCase):
                     "https://provider.example/v1/chat/completions",
                     {"Authorization": "Bearer test-key"},
                     {"model": "glm-5.1", "messages": []},
-                    180,
+                    300,
                 )
 
         message = str(raised.exception)
-        self.assertIn("model did not finish within 180 seconds", message.lower())
+        self.assertIn("model did not finish within 300 seconds", message.lower())
         self.assertNotIn("private provider detail", message)
 
     def test_request_json_does_not_use_hanging_urllib_transport(self):
@@ -78,7 +78,7 @@ class OpenAICompatibleTests(unittest.TestCase):
         )
         self.assertNotIn("test-secret-key", repr(config))
         self.assertIn("redacted", repr(config).lower())
-        self.assertEqual(config.timeout, 180)
+        self.assertEqual(config.timeout, 300)
 
     def test_config_rejects_insecure_remote_or_credentialed_urls(self):
         for url in (

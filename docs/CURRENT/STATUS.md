@@ -14,7 +14,7 @@
 - Resume generation supplies the model with an explicit source-resume numeric allowlist; rejected output identifies the unsupported tokens so failures are actionable without weakening the safeguard.
 - Grounding failures retain and display the rejected JSON and an unvalidated preview in the current session. Schema-valid failures also provide explicitly named unvalidated DOCX/PDF drafts; malformed schemas remain non-renderable.
 - New Resume Maker sessions default to the Z.AI Coding endpoint and `glm-5.1`; users can still replace both fields with another OpenAI-compatible provider.
-- Resume generation uses a user-adjustable 30–300 second timeout with a 180-second default. Connect and slow-model read timeouts have separate safe error messages.
+- Resume generation uses a user-adjustable 30–300 second timeout with a 300-second default. Connect and slow-model read timeouts have separate safe error messages.
 - Resume tailoring now maps every material JD requirement to supported exact resume evidence or an explicitly unsupported gap. Only supported terminology may become a candidate claim.
 - Unsupported inferred experience-duration phrases are removed before validation and document generation, fixing false `19 years of experience` claims while retaining raw provider JSON.
 - Validated and renderable unvalidated results include an embedded PDF preview, a JD evidence matrix, and deterministic ATS observations for contact, sections, title, dates, education, soft skills, seniority, measurable results, tone, web presence, word count and formatting.
